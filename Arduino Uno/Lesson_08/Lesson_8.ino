@@ -1,0 +1,15 @@
+int redPin = 9;
+int bright = 127;
+void setup() {
+  // put your setup code here, to run once:
+ pinMode(redPin, OUTPUT);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+  for(int i = 0; i < bright; i++){
+    analogWrite(redPin, i);
+    delay(10);
+  }
+
+}
